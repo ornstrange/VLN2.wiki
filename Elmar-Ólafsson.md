@@ -1,1 +1,0 @@
-Elmar Ólafsson á þessa dabók
