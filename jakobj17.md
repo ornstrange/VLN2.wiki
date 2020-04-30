@@ -1,0 +1,1 @@
+Jakob Daníel Jakobsson á þessa dagbók

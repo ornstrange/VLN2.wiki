@@ -1,0 +1,1 @@
+Örn Óli Strange á þessa dagbók.
