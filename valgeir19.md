@@ -1,1 +1,0 @@
-Valgeir Ingi Þórðarsson á þessa dagbók.
