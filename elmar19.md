@@ -6,3 +6,6 @@ Hópurinn vann saman í þarfagreiningar skýrslu, ég vann í notenda tilvikum.
 
 ### Miðvikudagurinn 29. Apríl
 Við kláruðum skýrsluna í dag, ég vann að mestu í notendatilvikum og samanburð við önnur kerfi.  Kvöldið fór í gera hana flotta.. kynnti mér enn fremur Django yfir daginn.
+
+### Fimmtudagurinn 30. Apríl
+Í dag fór ég í það verkefni að tengja Postgresql gagnagrunn við Django appið okkar, gekk vel. Hópurinn kom sér saman og við hófum vinnu á hönnunarskýrslu.
