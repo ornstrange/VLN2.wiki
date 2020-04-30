@@ -1,1 +1,1 @@
-Welcome to the VLN2 wiki!
+Veldu nafn hér til hægri.
