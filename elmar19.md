@@ -5,4 +5,4 @@
 Hópurinn vann saman í þarfagreiningar skýrslu, ég vann í notenda tilvikum. Kynnti mér betur Django um kvöldið.
 
 ### Miðvikudagurinn 29. Apríl
-Við kláruðum skýrsluna í dag, ég vann að mestu í notendatilvikum og samanburð við önnur kerfi.  Kvöldið fór í gera hana flotta.. kynnti mér en fremur Django yfir daginn.
+Við kláruðum skýrsluna í dag, ég vann að mestu í notendatilvikum og samanburð við önnur kerfi.  Kvöldið fór í gera hana flotta.. kynnti mér enn fremur Django yfir daginn.
